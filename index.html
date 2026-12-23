@@ -92,7 +92,7 @@
 </main>
 <footer><div class="wrap foot"><span>© АвтоКлиника+. Информация на сайте требует подтверждения владельцем.</span><span>Сайт-визитка автосервиса</span></div></footer>
 <script>
-const API_URL = 'avtoklinika-telegram.aerd98.workers.dev'; // замените на адрес опубликованного Worker
+const API_URL = 'avtoklinika-telegram.aerd98.workers.dev/api/request'; // замените на адрес опубликованного Worker
 const form=document.getElementById('requestForm'), statusBox=document.getElementById('status');
 form.addEventListener('submit',async e=>{
  e.preventDefault(); const data=Object.fromEntries(new FormData(form).entries());
